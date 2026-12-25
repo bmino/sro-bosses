@@ -44,6 +44,8 @@ export const BOSS_CONFIG = defineBosses({
   'Goria':                             { respawn: { interval:    3 * HOUR }, rewards: [] },
   'Hew Snake General [STR]':           { respawn: { interval:  7.0 * HOUR }, rewards: [Reward.SC, Reward.BC, Reward.LSC] },
   'Isyutaru':                          { respawn: { interval:    4 * HOUR }, rewards: [] },
+  'Ice King':                          { respawn: { interval:  12 * HOUR }, rewards: [] },
+  'Ice Queen':                         { respawn: { interval:  6 * HOUR }, rewards: [] },
   'Jung Snake General [INT]':          { respawn: { interval:  7.0 * HOUR }, rewards: [Reward.SC, Reward.BC, Reward.LSC] },
   'Ki Snake General [INT]':            { respawn: { interval:  7.0 * HOUR }, rewards: [Reward.SC, Reward.BC, Reward.LSC] },
   'Lost Pharaoh':                      { respawn: { interval:  8.5 * HOUR }, rewards: [Reward.SC, Reward.BC, Reward.LSC] },
